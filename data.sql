@@ -1,5 +1,4 @@
--- Rental Mobil Backend
--- Dibuat oleh: Josua Saragih (11S23028)
+CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
 CREATE TABLE IF NOT EXISTS users (
                                      id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
